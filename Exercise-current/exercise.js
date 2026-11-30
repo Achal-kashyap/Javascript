@@ -411,8 +411,22 @@
 // b.name="sham"
 // console.log(a,b)
 
+
 // const arr = ["navya", "Ram", "sham"]
 // const arr1 =arr.slice()
 // arr1[1]="sham"
 // console.log(arr,arr1)
+
+// const arr1=[]
+// for(const ele of arr){
+//     arr1.push(ele)
+// }
+// arr1[1]="sham"
+// console.log(arr,arr1)
+
+var person = {
+    name: "Ravi",
+    age: 23,
+    city: "Jaipur"
+};
 

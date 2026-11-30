@@ -1,0 +1,11 @@
+{
+    "name": "Ravi",
+    "age": 23,
+    "city": "Jaipur",
+    "marks": [34,34,45],
+    "iseligible": true
+    "college": {
+        "name": "jax"
+        "grnumber": "456321"
+    }
+}
