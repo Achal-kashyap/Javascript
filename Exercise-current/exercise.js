@@ -101,7 +101,7 @@
 // console.log(greet("Nirmal"));
 // console.log(greet("Aniket"));
 
-  
+
 // let arr=["ak","bk","ck"]
 // console.log(arr.includes("ck"))
 
@@ -393,6 +393,26 @@
 // console.log(Object.hasOwn(s1,"age"))
 
 // let s2={
-    
+
 // }
+
+// const a={
+//     name: "ram"
+// }
+// const b= Object.assign({},a)
+// b.name="sham"
+// console.log(a,b)
+
+// const a={
+//     name: "Ram"
+// }
+
+// const b={...a}
+// b.name="sham"
+// console.log(a,b)
+
+// const arr = ["navya", "Ram", "sham"]
+// const arr1 =arr.slice()
+// arr1[1]="sham"
+// console.log(arr,arr1)
 
