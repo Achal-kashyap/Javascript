@@ -424,9 +424,19 @@
 // arr1[1]="sham"
 // console.log(arr,arr1)
 
-var person = {
-    name: "Ravi",
-    age: 23,
-    city: "Jaipur"
-};
+// var person = {
+//     name: "Ravi",
+//     age: 23,
+//     city: "Jaipur",
+//     address: {
+//         city: "kangra",
+//         pin: 123456
+//     }
+// };
 
+// let jsonObj=JSON.stringify(person)
+// console.log(jsonObj)
+
+let jsonData=`{"name": "achal","marks":89}`
+let student=JSON.parse(jsonData)
+console.log(jsonData,student)
