@@ -437,6 +437,20 @@
 // let jsonObj=JSON.stringify(person)
 // console.log(jsonObj)
 
-let jsonData=`{"name": "achal","marks":89}`
-let student=JSON.parse(jsonData)
-console.log(jsonData,student)
+// let jsonData=`{"name": "achal","marks":89}`
+// let student=JSON.parse(jsonData)
+// console.log(jsonData,student)
+
+let profile1= {
+    name:"achal",
+    address: {
+        city: "Banglore",
+        pincode: 794613
+    }
+}
+
+const profile2={...profile1}
+profile2.name="k"
+profile2.address.city="ahemdabaad"
+console.log(profile1,profile2)
+
