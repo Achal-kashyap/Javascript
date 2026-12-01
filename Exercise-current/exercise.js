@@ -448,9 +448,11 @@ let profile1= {
         pincode: 794613
     }
 }
+let deep = JSON.parse(JSON.stringify(profile1));
 
-const profile2={...profile1}
-profile2.name="k"
-profile2.address.city="ahemdabaad"
-console.log(profile1,profile2)
+// profile2.address.city="ahemdabaad"
+// console.log(profile1,profile2)
 
+deep.address.city = "Rajkot";
+console.log(profile1.address.city,deep);   
+// profile2.name="k"
