@@ -441,18 +441,32 @@
 // let student=JSON.parse(jsonData)
 // console.log(jsonData,student)
 
-let profile1= {
-    name:"achal",
-    address: {
-        city: "Banglore",
-        pincode: 794613
-    }
-}
-let deep = JSON.parse(JSON.stringify(profile1));
+// let profile1= {
+//     name:"achal",
+//     address: {
+//         city: "Banglore",
+//         pincode: 794613
+//     }
+// }
+// let deep = JSON.parse(JSON.stringify(profile1));
 
 // profile2.address.city="ahemdabaad"
 // console.log(profile1,profile2)
 
-deep.address.city = "Rajkot";
-console.log(profile1.address.city,deep);   
+// deep.address.city = "Rajkot";
+// console.log(profile1.address.city,deep);   
 // profile2.name="k"
+
+
+
+var student = {
+    name: "Rohan",
+    address: {
+        city: "Pune",
+        pincode: 411001
+    }
+};
+
+console.log(student.address.city);
+console.log(student["address"]["pincode"]);
+
