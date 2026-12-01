@@ -469,4 +469,3 @@ var student = {
 
 console.log(student.address.city);
 console.log(student["address"]["pincode"]);
-
