@@ -508,4 +508,11 @@
 // });
 // console.log(cart)
 
+let student=[
+    {name: "A", marks: 97},
+    {name: "B", marks: 90},
+    {name: "c", marks: 93}
+]
 
+student.sort((a,b)=>a.marks>b.marks?1:-1)
+console.log(student)
