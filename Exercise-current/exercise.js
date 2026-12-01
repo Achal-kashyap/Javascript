@@ -459,13 +459,52 @@
 
 
 
-var student = {
-    name: "Rohan",
-    address: {
-        city: "Pune",
-        pincode: 411001
-    }
-};
+// var students= {
+//     name: "Rohan",
+//     address: {
+//         city: "Pune",
+//         pincode: 411001
+//     }
+// };
 
-console.log(student.address.city);
-console.log(student["address"]["pincode"]);
+// console.log(student.address.city);
+// console.log(student["address"]["pincode"]);
+
+
+// for (const key in student.address) {
+//     console.log(key + ">=" + student.address[key]);
+// }
+
+
+// let found = null;
+// for (let i = 0; i < students.length; i++) {
+//     if (students[i].name === "Rohan") {
+//         found = students[i];
+//         break;
+//     }
+// }
+// console.log(found)
+
+// const cart=[
+//     {name: "iPhone", price:55000},
+//     {name: "laptop", price:40000},
+//     {name: "watch", price:95000}
+// ]
+
+// let l=50000
+// let h=60000
+// let f=[]
+// for (i=0;i<cart.length-1;i++){
+//     if(cart[i].price>50000 && cart[i].price<60000){
+//         f.push(cart[i])
+//     }
+// }
+// console.log(f)
+// cart.sort((a,b)=>a.price>b.price?1:-1)
+// console.log(cart)
+
+// cart.sort(function(a, b) {
+//     return a.price-b.price;
+// });
+// console.log(cart)
+
