@@ -541,10 +541,10 @@
 // }
 
 
-// // if(true){
-// //     let y=20;
-// // }
-// // console.log(y)
+// if(true){
+//     let y=20;
+// }
+// console.log(y)
 
 // let a=null
 // a()
@@ -568,3 +568,34 @@
 
 // console.log("hello') syntaxerror
 
+// SyntaxError: Invalid or unexpected token
+//     at wrapSafe (node:internal/modules/cjs/loader:1866:18)
+//     at Module._compile (node:internal/modules/cjs/loader:1908:20)
+//     at Object..js (node:internal/modules/cjs/loader:2074:10)
+//     at Module.load (node:internal/modules/cjs/loader:1656:32)
+//     at Module._load (node:internal/modules/cjs/loader:1448:12)
+//     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+//     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+//     at node:internal/main/run_main_module:33:47
+
+
+// a()
+// ^
+
+// TypeError: a is not a function
+//     at Object.<anonymous> (C:\git-practice\javascript\Javascript\Exercise-current\exercise.js:550:1)
+//     at Module._compile (node:internal/modules/cjs/loader:1934:14)
+//     at Object..js (node:internal/modules/cjs/loader:2074:10)
+//     at Module.load (node:internal/modules/cjs/loader:1656:32)
+//     at Module._load (node:internal/modules/cjs/loader:1448:12)
+//     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+//     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+//     at node:internal/main/run_main_module:33:47
+
+console.log("start");
+try{
+    console.log(studentname)
+}catch(error){
+    console.log(error.message)
+}
+console.log("end")
