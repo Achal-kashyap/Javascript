@@ -508,11 +508,57 @@
 // });
 // console.log(cart)
 
-let student=[
-    {name: "A", marks: 97},
-    {name: "B", marks: 90},
-    {name: "c", marks: 93}
-]
+// let student=[
+//     {name: "A", marks: 97},
+//     {name: "B", marks: 90},
+//     {name: "c", marks: 93}
+// ]
 
-student.sort((a,b)=>a.marks>b.marks?1:-1)
-console.log(student)
+// student.sort((a,b)=>a.marks>b.marks?1:-1)
+// console.log(student)
+
+// var course = {
+//     name: "Full Stack",
+//     topics: ["HTML", "CSS", "JavaScript"]
+// };
+// console.log(course.topics[1]);   // CSS
+
+// let institute={
+//     name: "SU",
+//     dept: {
+//         name: "CSE",
+//         stu1:[
+//             { name: "Ravi", city: "Delhi" },
+//             { name: "Sneha", city: "Jaipur" }
+//         ]
+//     }
+// }
+// console.log(institute.dept.stu1[1].city)
+
+
+// for (var i = 0; i < institute.dept.stu1.length; i++) {
+//     console.log(institute.dept.stu1[i].name ,institute.dept.stu1[i].city ,);
+// }
+
+
+// // if(true){
+// //     let y=20;
+// // }
+// // console.log(y)
+
+// let a=null
+// a()
+// let person="ankush"
+// console.log(person.name)
+
+// let num=5;
+// console.log(num.toFixed(100))
+
+// ReferenceError
+// TypeError
+// RangeError
+
+// logicalerror
+// code works but the result is wrong
+
+
