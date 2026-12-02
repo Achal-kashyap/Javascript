@@ -562,3 +562,9 @@
 // code works but the result is wrong
 
 
+// for(let i=0; i<=10;i++){
+//     console.log(i)
+// }
+
+// console.log("hello') syntaxerror
+
