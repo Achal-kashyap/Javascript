@@ -592,10 +592,11 @@
 //     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
 //     at node:internal/main/run_main_module:33:47
 
-console.log("start");
-try{
-    console.log(studentname)
-}catch(error){
-    console.log(error.message)
-}
-console.log("end")
+// console.log("start");
+// try{
+//     console.log(studentname)
+// }catch(error){
+//     console.log(error.message)
+// }
+// console.log("end")
+
