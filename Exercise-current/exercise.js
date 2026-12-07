@@ -677,3 +677,37 @@
 // catch (outer) {//     console.log("Outer catch:", outer.message);
 // }
 
+// function divide(a, b) {
+//   if (b === 0) {
+//     throw {code:400,msg:"Cannot divide by zero"}
+//   }
+//   return a / b;
+// }
+// try {
+//   console.log(divide(10, 0));
+// } catch (error) {
+//   console.log("Caught:", error);
+// }
+
+// let a="10"
+// let b=20
+// console.log("start")
+// try{
+//     if(typeof a!="number" || typeof b!="number"){
+//         throw {code:505, msg:"asdfghj"}
+//     }
+// }catch(err){
+//     console.log(err.code,err.msg)
+// }finally{
+//     console.log("clean up")
+// }
+// console.log("end")
+console.log("start")
+try{
+    console.log(username)
+}catch(err){
+    throw err;
+}finally{
+    console.log("clean")
+}
+console.log("end")
