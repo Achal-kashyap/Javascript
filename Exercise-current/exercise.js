@@ -600,3 +600,81 @@
 // }
 // console.log("end")
 
+// try {
+//     console.log(studentName); // not defined
+// }
+// catch (err) {
+//     console.log("Error occurred:", err);
+// }
+
+// a=null
+// try{
+//     a()
+// }catch(err){
+//     console.log("error")
+//     console.log(err.message)
+//     console.log(err.name)
+// }
+
+// try{
+//     let stu;
+//     console.log(stu.touppercase())
+// }catch(err){
+//     console.log("Tu js chod de mittar")
+// }
+
+// try{
+//     const data=null
+//     data.splice(1,2,3)
+// }catch(err){
+//     console.log("dfg")
+// }
+
+ 
+
+// try{
+//     console.log("k")
+// }catch(err){
+//     console.log("dfg")
+// }finally{
+//     console.log("finally still runs")
+// }
+
+// try {
+//     throw "Error in try";
+// }
+// catch (e) {
+//     console.log("Caught:", e);
+// }
+// finally {
+//     console.log("Completed");
+// }
+
+
+// function test() {
+//     try {
+//         return "Returning from try";/*
+
+
+//     }catch(err){
+//         return("error msg")
+//     }
+//     finally {
+//         console.log("Finally still executed");
+//     }
+// }
+// console.log(test());
+
+
+// try {
+//     try {
+//         console.log(x);
+//     }
+//     catch (inner) {
+//         console.log("Inner catch:", inner.message);
+//     }
+// }
+// catch (outer) {
+//     console.log("Outer catch:", outer.message);
+// }
+
