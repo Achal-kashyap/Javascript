@@ -702,12 +702,14 @@
 //     console.log("clean up")
 // }
 // console.log("end")
-console.log("start")
-try{
-    console.log(username)
-}catch(err){
-    throw err;
-}finally{
-    console.log("clean")
-}
-console.log("end")
+// console.log("start")
+// try{
+//     console.log(username)
+// }catch(err){
+//     throw err;
+// }finally{
+//     console.log("clean")
+// }
+// console.log("end")
+
+
