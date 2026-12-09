@@ -712,4 +712,199 @@
 // }
 // console.log("end")
 
+// const prompt = require("prompt-sync")();
+// let num=Number(prompt("Enter a Number"));
+// try{
+//     if(isNaN){
+//         throw {code:401,msg:"asdfgh"}
+//     }
+// }catch(err){
+//     console.log(err.msg, err.code)
+// }
 
+// console.log("start")
+// try{
+//     console.log(studentName)
+// }catch(e){
+//     console.log("Something went wrong")
+//     console.error(e.message)
+// }
+
+
+// function greet(){
+//     console.log("Welcome to CG")
+// }
+// const greet=function(){
+//     console.log("Welcome to CG");
+// }
+
+
+// const greet= () =>{
+//     console.log("Welcome to CG")
+// }
+// greet()
+
+// const sayhi=()=>{
+//     console.log("Hi")
+// }
+
+
+// const greet =(name)=>{
+//     console.log("hi "+name)
+// }
+// greet("ak")
+
+// const sum=(a,b,c)=>{
+//     console.log(a+b+c)
+// }
+// sum(12,32,43)
+
+
+
+// const add=(a,b)=>{return a+b}
+// console.log(add(2,3))
+
+// 21. Merge Two Sorted Lists
+// Easy
+// Topics
+// premium lock icon
+// Companies
+// You are given the heads of two sorted linked lists list1 and list2.
+
+// Merge the two lists into one sorted list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
+
+// Return the head of the merged linked list.
+
+ 
+
+// Example 1:
+
+
+// Input: list1 = [1,2,4], list2 = [1,3,4]
+// Output: [1,1,2,3,4,4]
+// Example 2:
+
+// Input: list1 = [], list2 = []
+// Output: []
+// Example 3:
+
+// Input: list1 = [], list2 = [0]
+// Output: [0]
+ 
+
+// Constraints:
+
+// The number of nodes in both lists is in the range [0, 50].
+// -100 <= Node.val <= 100
+// Both list1 and list2 are sorted in non-decreasing order.
+ 
+
+
+// const mydata=()=>({name:"Anuj",age:20})
+// console.log(mydata())
+
+// const greet=(name="arpita")=>console.log("Hello "+name+"!")
+// greet()
+
+// const arr=[1,2,3,4]
+// arr.forEach((num)=>{console.log(num**2)})
+
+// const data={
+//     students: [
+//     {name:"Amar",age:21,marks:88},
+//     {name:"Amar",age:21,marks:88},
+//     {name:"Amar",age:21,marks:88}]}
+// data.students.forEach(ele=>{console.log(ele.marks,ele.age)})
+
+
+// map(): returns a new Array
+
+// const nums=[1,2,3,4]
+// let newarray=nums.map((num)=>{return num**3})
+// console.log(newarray)
+
+// const data={
+//     students: [
+//     {name:"Amar",age:21,marks:88},
+//     {name:"Amar",age:21,marks:88},
+//     {name:"Amar",age:21,marks:88}]}
+
+// data.students.map(()=>{})
+
+// let nums=[1,2,3,4,5,6]
+// let odds=nums.filter((num)=>{
+//     if(num%2==0){
+//         return num
+//     }
+// })
+// console.log(odds)
+
+// let even=nums.filter((n)=>n%2!=0)
+// console.log(even)
+
+// const orders = [
+//     {
+//         orderId: 1,
+//         products: [
+//             { name: "Laptop", price: 700000 },
+//             { name: "Mouse", price: 50000 }
+//         ]
+//     },
+//     {
+//         orderId: 2,
+//         products: [
+//             { name: "Keyboard", price: 100000 },
+//             { name: "Monitor", price: 100000 }
+//         ]
+//     }
+// ];
+// let total = 0;
+// for (let i = 0; i < orders.length; i++) {
+//     for (let j = 0; j < orders[i].products.length; j++) {
+//         total = total + orders[i].products[j].price;
+//     }
+// }
+// let result = {
+//     overall_price: total
+// };
+// console.log(result);
+
+// let sales = [
+//     { category: "Electronics", amount: 5000 },
+//     { category: "Fashion", amount: 2000 },
+//     { category: "Electronics", amount: 3000 },
+//     { category: "Fashion", amount: 4000 },
+//     { category: "Food", amount: 1000 }
+// ];
+// let result = {};
+// for (let i of sales) {
+//     let c = i.category;
+//     let a = i.amount;
+//     if (c in result) {
+//         result[c] = result[c] + a;
+//     }
+//     else {
+//         result[c] = a;
+//     }
+// }
+// console.log(result);
+
+const employees =[
+    { name: "Amit", department: "IT" },
+    { name: "Rahul", department: "HR" },
+    { name: "Priya", department: "IT" },
+    { name: "Neha", department: "Sales" },
+    { name: "Raj", department: "HR" },
+    { name: "Karan", department: "IT" }
+];
+let result={};
+for (let i of employees) {
+    let d=i.department;
+    if(d in result){
+        result[d]=result[d]+1;
+    }
+    else {
+        result[d] = 1;
+    }
+}
+console.log(result);
