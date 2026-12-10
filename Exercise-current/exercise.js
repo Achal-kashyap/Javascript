@@ -875,18 +875,29 @@
 // }
 // console.log(result);
 
-let arr=[23,56,67,89,79]; 
+// let arr=[23,56,67,89,79]; 
 // let total=arr.reduce((acc,curr)=>{return acc+curr},0)
 // console.log(total)
 
-let max=arr.reduce((acc,curr)=>{
-    return acc>curr ? acc:curr
-},arr[0])
-console.log(max)
+// let max=arr.reduce((acc,curr)=>{
+//     return acc>curr ? acc:curr
+// },arr[0])
+// console.log(max)
 
 
-let min=arr.reduce((acc,curr)=>{
-    return acc<curr ? acc:curr
-},arr[0])
-console.log(min)
+// let min=arr.reduce((acc,curr)=>{
+//     return acc<curr ? acc:curr
+// },arr[0])
+// console.log(min)
 
+
+
+const data={
+    students: [
+    {name:"Amar",age:21,marks:88},
+    {name:"Amar",age:21,marks:88},
+    {name:"Amar",age:21,marks:88}]}
+
+let max=data.students.reduce((acc,curr)=>{
+    acc>curr? acc: curr
+},0)
