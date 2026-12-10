@@ -889,3 +889,4 @@ let min=arr.reduce((acc,curr)=>{
     return acc<curr ? acc:curr
 },arr[0])
 console.log(min)
+
