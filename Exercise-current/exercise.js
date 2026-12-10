@@ -764,40 +764,6 @@
 // const add=(a,b)=>{return a+b}
 // console.log(add(2,3))
 
-// 21. Merge Two Sorted Lists
-// Easy
-// Topics
-// premium lock icon
-// Companies
-// You are given the heads of two sorted linked lists list1 and list2.
-
-// Merge the two lists into one sorted list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
-
-// Return the head of the merged linked list.
-
- 
-
-// Example 1:
-
-
-// Input: list1 = [1,2,4], list2 = [1,3,4]
-// Output: [1,1,2,3,4,4]
-// Example 2:
-
-// Input: list1 = [], list2 = []
-// Output: []
-// Example 3:
-
-// Input: list1 = [], list2 = [0]
-// Output: [0]
- 
-
-// Constraints:
-
-// The number of nodes in both lists is in the range [0, 50].
-// -100 <= Node.val <= 100
-// Both list1 and list2 are sorted in non-decreasing order.
- 
 
 
 // const mydata=()=>({name:"Anuj",age:20})
@@ -840,7 +806,7 @@
 // console.log(odds)
 
 // let even=nums.filter((n)=>n%2!=0)
-// console.log(even)
+// // console.log(even)
 
 // const orders = [
 //     {
@@ -889,22 +855,37 @@
 // }
 // console.log(result);
 
-const employees =[
-    { name: "Amit", department: "IT" },
-    { name: "Rahul", department: "HR" },
-    { name: "Priya", department: "IT" },
-    { name: "Neha", department: "Sales" },
-    { name: "Raj", department: "HR" },
-    { name: "Karan", department: "IT" }
-];
-let result={};
-for (let i of employees) {
-    let d=i.department;
-    if(d in result){
-        result[d]=result[d]+1;
-    }
-    else {
-        result[d] = 1;
-    }
-}
-console.log(result);
+// const employees =[
+//     { name: "Amit", department: "IT" },
+//     { name: "Rahul", department: "HR" },
+//     { name: "Priya", department: "IT" },
+//     { name: "Neha", department: "Sales" },
+//     { name: "Raj", department: "HR" },
+//     { name: "Karan", department: "IT" }
+// ];
+// let result={};
+// for (let i of employees) {
+//     let d=i.department;
+//     if(d in result){
+//         result[d]=result[d]+1;
+//     }
+//     else {
+//         result[d] = 1;
+//     }
+// }
+// console.log(result);
+
+let arr=[23,56,67,89,79]; 
+// let total=arr.reduce((acc,curr)=>{return acc+curr},0)
+// console.log(total)
+
+let max=arr.reduce((acc,curr)=>{
+    return acc>curr ? acc:curr
+},arr[0])
+console.log(max)
+
+
+let min=arr.reduce((acc,curr)=>{
+    return acc<curr ? acc:curr
+},arr[0])
+console.log(min)
