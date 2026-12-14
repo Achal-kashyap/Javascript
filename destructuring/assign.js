@@ -8,6 +8,7 @@ console.log(name);
 console.log(age);
 console.log(role);
 
+
 // Q1.3 Find and correct the error in the following code.
 var colors = ["Red", "Green", "Blue"];
 var [first, second, third] = colors;
