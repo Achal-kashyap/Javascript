@@ -796,3 +796,39 @@
 // console.log("Sum: " + sum);
 // console.log("Average: " + average);
 
+
+let result = {};
+
+for (let i = 0; i < employees.length; i++) {
+
+    let dept = employees[i].department;
+
+    if (result[dept] == undefined) {
+        result[dept] = {
+            totalSalary: 0,
+            count: 0,
+            highestSalary: 0,
+            highestPaid: ""
+        };
+    }
+    result[dept].totalSalary =
+        result[dept].totalSalary + employees[i].salary;
+
+    result[dept].count++;
+
+    if (employees[i].salary > result[dept].highestSalary) {
+        result[dept].highestSalary = employees[i].salary;
+        result[dept].highestPaid = employees[i].name;
+    }
+}
+
+for (let dept in result) {
+
+    result[dept].averageSalary =
+        result[dept].totalSalary / result[dept].count;
+
+    delete result[dept].count;
+    delete result[dept].highestSalary;
+}
+
+console.log(result);

@@ -892,12 +892,257 @@
 
 
 
-const data={
-    students: [
-    {name:"Amar",age:21,marks:88},
-    {name:"Amar",age:21,marks:88},
-    {name:"Amar",age:21,marks:88}]}
+// const data={
+//     students: [
+//     {name:"Amar",age:21,marks:88},
+//     {name:"Amar",age:21,marks:96},
+//     {name:"Amar",age:21,marks:88}]}
 
-let max=data.students.reduce((acc,curr)=>{
-    acc>curr? acc: curr
-},0)
+// let max=data.students.reduce((acc,curr)=>{
+//     return acc>curr.marks  ? acc: curr.marks
+// },0)
+// console.log(max)
+
+
+// let total=data.students.reduce((acc,curr)=>{
+//     return acc+curr.marks
+// },0)
+// console.log(total)
+
+// let marksArr=data.students.reduce((a,c)=>{
+//     a.push(c.marks)
+//     return a
+// },[])
+// console.log(marksArr)
+
+
+//  let sales = [
+//     { category: "Electronics", amount: 5000 },
+//     { category: "Fashion", amount: 2000 },
+//     { category: "Electronics", amount: 3000 },
+//     { category: "Fashion", amount: 4000 },
+//     { category: "Food", amount: 1000 }
+// ];
+// let ans=sales.reduce((a,c)=>{
+//     if(!a[c.category]){
+//         a[c.category]=[]
+//     }
+//     a[c.category].push(c.name);
+//     return a
+// },{})
+
+// for (const key in ans){
+//     console.log(key,ans[key].join(", "))
+// }
+
+// let speed = 150;
+// let limit=92;
+// console.log(`Status: ${speed >= limit ? "overspeed" : "Regular"}`);
+
+
+// let marks = 92;
+// let passingMarks=35
+// console.log(`${marks >= passingMarks ? "Pass" : "Fail"}`);
+
+
+// let student = { name: "Krishna", branch: "CSE" };
+// console.log(`Student: ${student.name} - ${student.branch}`);
+
+
+// let topics = ["HTML", "CSS", "JS"];
+// console.log(`We teach: ${topics.join(", ")}`);
+
+// let arr=[98,98,63,67]
+// let [m1,m2,m3,m4]=arr
+// console.log(m2)
+
+
+
+
+// const employees = [
+//     { id: 1, name: "Rahul", department: "IT", salary: 50000 },
+//     { id: 2, name: "Amit", department: "HR", salary: 35000 },
+//     { id: 3, name: "Priya", department: "IT", salary: 75000 },
+//     { id: 4, name: "Neha", department: "HR", salary: 45000 },
+//     { id: 5, name: "Raj", department: "Sales", salary: 60000 },
+//     { id: 6, name: "Simran", department: "IT", salary: 90000 },
+//     { id: 7, name: "Karan", department: "Sales", salary: 40000 }
+// ];
+
+// let result = {};
+
+// for (let i = 0; i < employees.length; i++) {
+
+//     let dept = employees[i].department;
+
+//     if (!result[dept]) {
+//         result[dept] = {
+//             totalSalary: 0,
+//             count: 0,
+//             highestSalary: 0,
+//             highestPaid: ""
+//         };
+//     }
+
+//     result[dept].totalSalary += employees[i].salary;
+
+//     result[dept].count++;
+
+//     if (employees[i].salary > result[dept].highestSalary) {
+//         result[dept].highestSalary = employees[i].salary;
+//         result[dept].highestPaid = employees[i].name;
+//     }
+// }
+
+// for (let dept in result) {
+
+//     result[dept].averageSalary =
+//         result[dept].totalSalary / result[dept].count;
+//     delete result[dept].count;
+//     delete result[dept].highestSalary;
+// }
+
+// console.log(result);
+
+// var marks = [90, 85, 78, 92];
+// var [first, , third] = marks;
+// console.log(first);
+// console.log(third);
+
+// var students = ["Jenil", "Arjun", "Krishna", "Yashvi"];
+
+
+// var nums = [1, [2, 3], 4];
+// var [a, [b, c], d] = nums;
+// console.log(a, b, c, d);
+
+
+// let profile={
+//     username: "davide@132",
+//     password: "1234567"
+// }
+
+// const{username,password}=profile
+// console.log(password,username)
+
+// var student = {
+//     name: "Krishna",
+//     age: 18
+// };
+// var { name: studentName, age: studentAge } = student;
+// console.log(studentName);
+// console.log(studentAge);  
+
+
+// const employees =[
+// { id: 1, name: "Rahul", department: "IT", salary: 50000 },
+// { id: 2, name: "Amit", department: "HR", salary: 35000 },
+// { id: 3, name: "Priya", department: "IT", salary: 75000 },
+// { id: 4, name: "Neha", department: "HR", salary: 45000 },
+// {id: 5, name: "Raj", department: "Sales", salary: 60000 },
+// {id: 6, name: "Simran", department: "IT", salary: 90000 },
+// { id: 7, name: "Karan", department: "Sales", salary: 40000 }
+// ]
+
+// let result={}
+// for (let i = 0; i < employees.length; i++) {
+//     let d= employees[i].department;
+
+//     if (!result[d]) {
+//         result[d] = {
+//             totalSalary: 0,
+//             count: 0,
+//             highestSalary: 0,
+//             highestPaid: ""
+//         };
+//     }  
+//     result[d].totalSalary += employees[i].salary;
+//     result[d].count++;
+
+//     if(employees[i].salary > result[d].highestSalary){
+//         result[d].highestSalary=employees[i].salary
+//         result[d].highestPaid=employees[i].name
+//     }
+// }
+// for(let d in result){
+//     result[d].avgSalary=result[d].totalSalary/result[d].count
+//     delete result[d].count
+//     delete result[d].highestSalary
+// }
+// console.log(result)
+
+
+
+
+//  const cart = [
+//     {
+//         customer: "Rahul",
+//         items: [
+//             { name: "Laptop", category: "Electronics", price: 50000, qty: 1 },
+//             { name: "Mouse", category: "Accessories", price: 1000, qty: 2 }
+//         ]
+//     },
+//     {
+//         customer: "Priya",
+//         items: [
+//             { name: "Mobile", category: "Electronics", price: 20000, qty: 2 },
+//             { name: "Keyboard", category: "Accessories", price: 2000, qty: 1 }
+//         ]
+//     }
+// ];
+// const discounts = {
+//     Electronics: 10,
+//     Accessories: 20
+// };
+// for (let i = 0; i < cart.length; i++) {
+//     let total = 0;
+//     for (let j = 0; j < cart[i].items.length; j++) {
+//         let item = cart[i].items[j];
+//         let price = item.price * item.qty;
+//         let discount = 0;
+//         if (item.category == "Electronics") {
+//             discount = price * 10 / 100;
+//         }
+//         else if (item.category == "Accessories") {
+//             discount = price * 20 / 100;
+//         }
+//         let finalPrice = price - discount;
+//         total = total + finalPrice;
+//     }
+//     console.log(cart[i].customer, "Final Bill:", total);
+// }
+
+
+
+// let student = {
+//   name: "Arjun",
+//   age: 19,
+//   branch: "CSE"
+// };
+// let { name, age, branch } = student;
+// console.log(name, age, branch);
+
+// let { name: studentName, age: studentAge } = student;
+// console.log(studentName);
+
+// let student = {
+//   name: "Jenil", 
+//   marks: {
+//     math: 90,
+//     physics: 88
+//   }
+// };
+// let { name, marks: { math, physics } } = student;
+// console.log(math, physics);
+
+
+// function show({ name, age }) {
+//   console.log(name, age);
+// }
+// show({ name: "Krishna", age: 18 });
+
+// let prices=[100,200,300]
+// prices.forEach((price,index,arr))=>{
+//     arr[index]=price-price*0.10
+// }
+// console.log(prices)
