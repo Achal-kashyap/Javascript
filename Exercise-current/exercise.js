@@ -630,7 +630,7 @@
 //     console.log("dfg")
 // }
 
- 
+
 
 // try{
 //     console.log("k")
@@ -1146,3 +1146,239 @@
 //     arr[index]=price-price*0.10
 // }
 // console.log(prices)
+
+
+
+// let marks=[98,87,78,56]
+// const [math, , , sci]=marks
+// console.log(math)
+
+// let n = 5;
+
+// for(let i = 1; i <= n; i++){
+//     let row = "";
+//     for(let j = 1; j <= i; j++){
+//         row += "* ";
+//     }
+//     for(let j = 1; j <= 2 * (n-i); j++){
+//         row += "  ";
+//     }
+//     for(let j = 1; j <= i; j++){
+//         row += "* ";
+//     }
+//     console.log(row);
+// }
+// for(let i = n; i >= 1; i--){
+//     let row = "";
+//     for(let j = 1; j <= i; j++){
+//         row += "* ";
+//     }
+//     for(let j = 1; j <= 2 * (n-i); j++){
+//         row += "  ";
+//     }
+//     for(let j = 1; j <= i; j++){
+//         row += "* ";
+//     }
+//     console.log(row);
+// }
+
+
+
+// 21. Merge Two Sorted Lists
+// Easy
+// Topics
+// premium lock icon
+// Companies
+// You are given the heads of two sorted linked lists list1 and list2.
+
+// Merge the two lists into one sorted list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
+
+// Return the head of the merged linked list.
+
+
+
+// Example 1:
+
+
+// Input: list1 = [1,2,4], list2 = [1,3,4]
+// Output: [1,1,2,3,4,4]
+// Example 2:
+
+// Input: list1 = [], list2 = []
+// Output: []
+// Example 3:
+
+// Input: list1 = [], list2 = [0]
+// Output: [0]
+
+
+// Constraints:
+
+// The number of nodes in both lists is in the range [0, 50].
+// -100 <= Node.val <= 100
+// Both list1 and list2 are sorted in non-decreasing order.
+
+
+// let arr1=[1,2,4]
+// let arr2=[1,3,4]
+// let i=0
+// let j=0
+// let result=[]
+// while(i<arr1[i] && j<arr2[j]){
+//     if (arr1[i]<arr2[j]){
+//         result.push(arr1[i])
+//         i++
+//     }
+//     else{
+//         result.push(arr2[j])
+//         j++
+//     }
+// }
+// while(i<arr1[i]){
+//     result.push(arr1[i])
+//     i++
+// }
+// while(j<arr2[j]){
+//     result.push(arr2[j])
+//     j++
+// }
+// console.log(result)
+
+
+// let fruits=["kiwi","Apple","Banana","Apple","kiwi"]
+// fruits.reduce((acc,curr)=>{
+//     if(acc[curr]==undefined){
+//         acc[curr]=1
+//     }else{
+//         acc[curr]++
+//     }
+//     return acc
+// },{})
+// let arr1=[1,2,3]
+// let arr2=[...arr1]
+// console.log(arr2)
+
+// let s = "leetcode";
+// let freq={}
+// for(let ch of s){
+//     if(freq[ch] ===undefined){
+//         freq[ch]=1
+//     }
+//     else{
+//         freq[ch]++
+//     }
+// }
+// let ans = -1
+// for (let i=0; i<s.length;i++){
+//     if(freq[s[i]]===1){
+//         ans=i
+//         break;
+//     }
+// }
+// console.log(ans)
+
+
+// let magazine = "aab";
+// let ransomNote = "atra";
+// let freq= new Map()
+
+// for(let ch of magazine){
+//     if(freq.has(ch)){
+//         freq.set(ch,freq.get(ch)+1)
+//     }
+//     else{
+//         freq.set(ch,1)
+//     }
+// }
+// console.log(freq)
+// let ans=true
+
+// for(let ch of ransomNote){
+//     if(freq.has(ch) && freq.has(ch)>0){
+//         freq.set(ch,freq.get(ch)-1)
+//     }
+//     else{
+//         ans=false
+//         break
+//     }
+// }
+// console.log(freq)
+// console.log(ans)
+
+
+// let nums = [2, 7, 11, 15];
+// let target = 9;
+// let freq = new Map();
+// for (let i = 0; i < nums.length; i++) {
+//     let remaining = target - nums[i];
+
+//     if (freq.has(remaining)) {
+//         console.log([freq.get(remaining), i]);
+//         break;
+//     } else {
+//         freq.set(nums[i], i);
+//     }
+// }
+
+
+
+// const name = "Arjun";
+// const age = 19;
+
+// const student = {
+//   name,
+//   age
+// };
+
+// console.log(student)
+
+
+// const student = {
+//   greet() {
+//     console.log("Hello!");
+//   }
+// };
+// console.log(student)
+
+
+// const key = "score";
+
+// const student = {
+//   name: "Mahir",
+//   [key]: 95
+// };
+// console.log(student.score); 
+
+
+// const fieldName = "email";
+// const formData = {
+//     [fieldName]: "student@gmail.com",
+//     submit() {
+//         console.log("Form submitted");
+//     }
+// };
+// console.log(formData)
+
+
+
+
+// let nums = [1, 1, 1];
+// let k = 2;
+// let freq = new Map();
+// freq.set(0, 1);
+// let total = 0;
+// let count = 0;
+// for (let i of nums) {
+//     total += i;
+//     let rem = total - k;
+//     if (freq.has(rem)) {
+//         count += freq.get(rem);
+//     }
+//     if (freq.has(total)) {
+//         freq.set(total, freq.get(total) + 1);
+//     } else {
+//         freq.set(total, 1);
+//     }
+// }
+
+// console.log(count);
